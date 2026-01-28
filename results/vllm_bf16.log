@@ -1,0 +1,176 @@
+
+Benchmarking VLLM MoE (BF16)...
+Device: sm100
+
+Config: gpt-oss-20b-32e4t (E=32, topk=4, H=2880, I=2880)
+  Batch size 1... WARNING 01-19 10:34:18 [fused_moe.py:888] Using default MoE config. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/vllm_venv/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/configs/E=32,N=2880,device_name=NVIDIA_B200.json
+0.1978 +/- 0.0227 ms (1.01 TFLOPS)
+  Batch size 2... WARNING 01-19 10:34:18 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2111 +/- 0.0434 ms (1.89 TFLOPS)
+  Batch size 4... WARNING 01-19 10:34:18 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2890 +/- 0.0338 ms (2.76 TFLOPS)
+  Batch size 8... WARNING 01-19 10:34:18 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.3388 +/- 0.0068 ms (4.70 TFLOPS)
+  Batch size 16... WARNING 01-19 10:34:18 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4022 +/- 0.0098 ms (7.92 TFLOPS)
+  Batch size 32... WARNING 01-19 10:34:18 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4347 +/- 0.1210 ms (14.65 TFLOPS)
+  Batch size 64... WARNING 01-19 10:34:19 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.5002 +/- 0.1448 ms (25.47 TFLOPS)
+  Batch size 128... WARNING 01-19 10:34:19 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.5091 +/- 0.1449 ms (50.05 TFLOPS)
+  Batch size 256... WARNING 01-19 10:34:19 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.5244 +/- 0.1426 ms (97.18 TFLOPS)
+  Batch size 512... WARNING 01-19 10:34:19 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.8261 +/- 0.6248 ms (123.37 TFLOPS)
+  Batch size 1024... WARNING 01-19 10:34:19 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.8121 +/- 0.2141 ms (251.02 TFLOPS)
+  Batch size 2048... WARNING 01-19 10:34:19 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+1.2943 +/- 0.0154 ms (314.98 TFLOPS)
+  Batch size 4096... WARNING 01-19 10:34:20 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+2.5179 +/- 0.4518 ms (323.83 TFLOPS)
+
+Config: gpt-oss-20b-32e2t (E=32, topk=2, H=2880, I=2880)
+  Batch size 1... WARNING 01-19 10:34:20 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2051 +/- 0.0826 ms (0.49 TFLOPS)
+  Batch size 2... WARNING 01-19 10:34:20 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2090 +/- 0.0841 ms (0.95 TFLOPS)
+  Batch size 4... WARNING 01-19 10:34:20 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2308 +/- 0.0999 ms (1.73 TFLOPS)
+  Batch size 8... WARNING 01-19 10:34:20 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.6189 +/- 0.8096 ms (1.29 TFLOPS)
+  Batch size 16... WARNING 01-19 10:34:20 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.3637 +/- 0.0082 ms (4.38 TFLOPS)
+  Batch size 32... WARNING 01-19 10:34:20 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.3989 +/- 0.0045 ms (7.99 TFLOPS)
+  Batch size 64... WARNING 01-19 10:34:21 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4529 +/- 0.0067 ms (14.07 TFLOPS)
+  Batch size 128... WARNING 01-19 10:34:21 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4545 +/- 0.0066 ms (28.03 TFLOPS)
+  Batch size 256... WARNING 01-19 10:34:21 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4635 +/- 0.0062 ms (54.97 TFLOPS)
+  Batch size 512... WARNING 01-19 10:34:21 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4820 +/- 0.0059 ms (105.73 TFLOPS)
+  Batch size 1024... WARNING 01-19 10:34:21 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.6123 +/- 0.0236 ms (166.46 TFLOPS)
+  Batch size 2048... WARNING 01-19 10:34:21 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.8675 +/- 0.1859 ms (234.97 TFLOPS)
+  Batch size 4096... WARNING 01-19 10:34:21 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+1.4059 +/- 0.2283 ms (289.97 TFLOPS)
+
+Config: gpt-oss-20b-32e8t (E=32, topk=8, H=2880, I=2880)
+  Batch size 1... WARNING 01-19 10:34:22 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.5971 +/- 0.8229 ms (0.67 TFLOPS)
+  Batch size 2... WARNING 01-19 10:34:22 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2850 +/- 0.0065 ms (2.79 TFLOPS)
+  Batch size 4... WARNING 01-19 10:34:22 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.3544 +/- 0.0073 ms (4.49 TFLOPS)
+  Batch size 8... WARNING 01-19 10:34:22 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4016 +/- 0.0053 ms (7.93 TFLOPS)
+  Batch size 16... WARNING 01-19 10:34:22 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4315 +/- 0.0064 ms (14.76 TFLOPS)
+  Batch size 32... WARNING 01-19 10:34:22 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4296 +/- 0.0069 ms (29.65 TFLOPS)
+  Batch size 64... WARNING 01-19 10:34:22 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4666 +/- 0.0073 ms (54.60 TFLOPS)
+  Batch size 128... WARNING 01-19 10:34:22 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.5004 +/- 0.0905 ms (101.84 TFLOPS)
+  Batch size 256... WARNING 01-19 10:34:23 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.6361 +/- 0.1639 ms (160.23 TFLOPS)
+  Batch size 512... WARNING 01-19 10:34:23 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.9304 +/- 0.2227 ms (219.09 TFLOPS)
+  Batch size 1024... WARNING 01-19 10:34:23 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+1.6570 +/- 0.7940 ms (246.04 TFLOPS)
+  Batch size 2048... WARNING 01-19 10:34:23 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+2.2926 +/- 0.0630 ms (355.66 TFLOPS)
+  Batch size 4096... WARNING 01-19 10:34:24 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+4.8675 +/- 1.3390 ms (335.03 TFLOPS)
+
+Config: deepseek-v3-scaled-256e8t (E=256, topk=8, H=2560, I=8960)
+  Batch size 1... WARNING 01-19 10:34:25 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+WARNING 01-19 10:34:25 [fused_moe.py:888] Using default MoE config. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/vllm_venv/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/configs/E=256,N=8960,device_name=NVIDIA_B200.json
+0.3641 +/- 0.0065 ms (3.02 TFLOPS)
+  Batch size 2... WARNING 01-19 10:34:25 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.5120 +/- 0.0062 ms (4.30 TFLOPS)
+  Batch size 4... WARNING 01-19 10:34:25 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+1.0090 +/- 0.1943 ms (4.36 TFLOPS)
+  Batch size 8... WARNING 01-19 10:34:25 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+1.9171 +/- 0.7460 ms (4.59 TFLOPS)
+  Batch size 16... WARNING 01-19 10:34:26 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+2.4866 +/- 0.1576 ms (7.08 TFLOPS)
+  Batch size 32... WARNING 01-19 10:34:27 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+4.6274 +/- 1.4474 ms (7.61 TFLOPS)
+  Batch size 64... WARNING 01-19 10:34:28 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+5.8721 +/- 0.5671 ms (12.00 TFLOPS)
+  Batch size 128... WARNING 01-19 10:34:29 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+6.1054 +/- 0.3075 ms (23.08 TFLOPS)
+  Batch size 256... WARNING 01-19 10:34:31 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+6.9905 +/- 1.7563 ms (40.32 TFLOPS)
+  Batch size 512... WARNING 01-19 10:34:32 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+7.7233 +/- 2.5039 ms (72.99 TFLOPS)
+  Batch size 1024... WARNING 01-19 10:34:34 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+8.3478 +/- 2.5221 ms (135.06 TFLOPS)
+  Batch size 2048... WARNING 01-19 10:34:36 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+12.1288 +/- 2.6929 ms (185.91 TFLOPS)
+  Batch size 4096... WARNING 01-19 10:34:39 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+22.0050 +/- 5.4593 ms (204.94 TFLOPS)
+
+Config: gpt-oss-small-8e2t (E=8, topk=2, H=2880, I=2880)
+  Batch size 1... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+WARNING 01-19 10:34:44 [fused_moe.py:888] Using default MoE config. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/vllm_venv/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/configs/E=8,N=2880,device_name=NVIDIA_B200.json
+0.1892 +/- 0.0288 ms (0.53 TFLOPS)
+  Batch size 2... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.1884 +/- 0.0132 ms (1.06 TFLOPS)
+  Batch size 4... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.1907 +/- 0.0061 ms (2.09 TFLOPS)
+  Batch size 8... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2098 +/- 0.0071 ms (3.80 TFLOPS)
+  Batch size 16... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2362 +/- 0.0130 ms (6.74 TFLOPS)
+  Batch size 32... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2375 +/- 0.0062 ms (13.41 TFLOPS)
+  Batch size 64... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2406 +/- 0.0266 ms (26.47 TFLOPS)
+  Batch size 128... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2675 +/- 0.1293 ms (47.63 TFLOPS)
+  Batch size 256... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.3153 +/- 0.1289 ms (80.83 TFLOPS)
+  Batch size 512... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.3574 +/- 0.1288 ms (142.59 TFLOPS)
+  Batch size 1024... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4844 +/- 0.1478 ms (210.43 TFLOPS)
+  Batch size 2048... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.7223 +/- 0.1842 ms (282.22 TFLOPS)
+  Batch size 4096... WARNING 01-19 10:34:44 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+1.6397 +/- 0.9238 ms (248.64 TFLOPS)
+
+Config: gpt-oss-small-16e4t (E=16, topk=4, H=2880, I=2880)
+  Batch size 1... WARNING 01-19 10:34:45 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+WARNING 01-19 10:34:45 [fused_moe.py:888] Using default MoE config. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/vllm_venv/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/configs/E=16,N=2880,device_name=NVIDIA_B200.json
+0.1901 +/- 0.0073 ms (1.05 TFLOPS)
+  Batch size 2... WARNING 01-19 10:34:45 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2030 +/- 0.0061 ms (1.96 TFLOPS)
+  Batch size 4... WARNING 01-19 10:34:45 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2122 +/- 0.0064 ms (3.75 TFLOPS)
+  Batch size 8... WARNING 01-19 10:34:45 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2802 +/- 0.0069 ms (5.68 TFLOPS)
+  Batch size 16... WARNING 01-19 10:34:45 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.2851 +/- 0.0064 ms (11.17 TFLOPS)
+  Batch size 32... WARNING 01-19 10:34:45 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.3083 +/- 0.0062 ms (20.66 TFLOPS)
+  Batch size 64... WARNING 01-19 10:34:45 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.3095 +/- 0.0064 ms (41.16 TFLOPS)
+  Batch size 128... WARNING 01-19 10:34:45 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.3169 +/- 0.0060 ms (80.40 TFLOPS)
+  Batch size 256... WARNING 01-19 10:34:45 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.3841 +/- 0.0111 ms (132.67 TFLOPS)
+  Batch size 512... WARNING 01-19 10:34:45 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.4728 +/- 0.0071 ms (215.58 TFLOPS)
+  Batch size 1024... WARNING 01-19 10:34:45 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+0.7208 +/- 0.0185 ms (282.81 TFLOPS)
+  Batch size 2048... WARNING 01-19 10:34:46 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+1.2975 +/- 0.2483 ms (314.20 TFLOPS)
+  Batch size 4096... WARNING 01-19 10:34:46 [workspace.py:215] WorkspaceManager already initialized on device cuda, reinitializing on device cuda
+2.8582 +/- 1.1692 ms (285.28 TFLOPS)
+
+Results saved to results_vllm_moe_bf16.pkl

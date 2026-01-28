@@ -1,0 +1,103 @@
+
+Benchmarking SGLANG MoE (BF16)...
+Device: sm100
+
+Config: gpt-oss-20b-32e4t (E=32, topk=4, H=2880, I=2880)
+  Batch size 1... [2026-01-19 10:37:41] WARNING fused_moe_triton_config.py:128: Using default MoE kernel config. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/sglang_venv/lib/python3.12/site-packages/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_5_1/E=32,N=2880,device_name=NVIDIA_B200.json, you can create them with https://github.com/sgl-project/sglang/tree/main/benchmark/kernels/fused_moe_triton
+[2026-01-19 10:37:41] WARNING fused_moe_triton_config.py:120: Using MoE kernel config with down_moe=False. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/sglang_venv/lib/python3.12/site-packages/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_5_1/E=32,N=2880,device_name=NVIDIA_B200_down.json, you can create them with https://github.com/sgl-project/sglang/tree/main/benchmark/kernels/fused_moe_triton
+0.2521 +/- 0.0137 ms (0.79 TFLOPS)
+  Batch size 2... 0.2614 +/- 0.0146 ms (1.52 TFLOPS)
+  Batch size 4... 0.2926 +/- 0.0256 ms (2.72 TFLOPS)
+  Batch size 8... 0.3526 +/- 0.2691 ms (4.52 TFLOPS)
+  Batch size 16... 0.4017 +/- 0.0075 ms (7.93 TFLOPS)
+  Batch size 32... 0.4385 +/- 0.0086 ms (14.53 TFLOPS)
+  Batch size 64... 0.4460 +/- 0.0066 ms (28.56 TFLOPS)
+  Batch size 128... 0.4516 +/- 0.0053 ms (56.42 TFLOPS)
+  Batch size 256... 0.4682 +/- 0.0057 ms (108.85 TFLOPS)
+  Batch size 512... 0.5623 +/- 0.0094 ms (181.24 TFLOPS)
+  Batch size 1024... 0.7497 +/- 0.0083 ms (271.90 TFLOPS)
+  Batch size 2048... 1.1920 +/- 0.0260 ms (342.02 TFLOPS)
+  Batch size 4096... 2.0611 +/- 0.0178 ms (395.61 TFLOPS)
+
+Config: gpt-oss-20b-32e2t (E=32, topk=2, H=2880, I=2880)
+  Batch size 1... 0.1842 +/- 0.0090 ms (0.54 TFLOPS)
+  Batch size 2... 0.1847 +/- 0.0106 ms (1.08 TFLOPS)
+  Batch size 4... 0.1991 +/- 0.0082 ms (2.00 TFLOPS)
+  Batch size 8... 0.2653 +/- 0.0072 ms (3.00 TFLOPS)
+  Batch size 16... 0.3315 +/- 0.0093 ms (4.80 TFLOPS)
+  Batch size 32... 0.3859 +/- 0.0101 ms (8.25 TFLOPS)
+  Batch size 64... 0.4486 +/- 0.0078 ms (14.20 TFLOPS)
+  Batch size 128... 0.4494 +/- 0.0053 ms (28.35 TFLOPS)
+  Batch size 256... 0.4561 +/- 0.0062 ms (55.86 TFLOPS)
+  Batch size 512... 0.4707 +/- 0.0059 ms (108.26 TFLOPS)
+  Batch size 1024... 0.5898 +/- 0.0220 ms (172.81 TFLOPS)
+  Batch size 2048... 0.7517 +/- 0.0072 ms (271.17 TFLOPS)
+  Batch size 4096... 1.2299 +/- 0.0370 ms (331.47 TFLOPS)
+
+Config: gpt-oss-20b-32e8t (E=32, topk=8, H=2880, I=2880)
+  Batch size 1... 0.2590 +/- 0.0157 ms (1.54 TFLOPS)
+  Batch size 2... 0.2921 +/- 0.0209 ms (2.73 TFLOPS)
+  Batch size 4... 0.3574 +/- 0.0090 ms (4.46 TFLOPS)
+  Batch size 8... 0.4093 +/- 0.0080 ms (7.78 TFLOPS)
+  Batch size 16... 0.4392 +/- 0.0082 ms (14.50 TFLOPS)
+  Batch size 32... 0.4384 +/- 0.0086 ms (29.06 TFLOPS)
+  Batch size 64... 0.4532 +/- 0.0067 ms (56.22 TFLOPS)
+  Batch size 128... 0.4671 +/- 0.0075 ms (109.10 TFLOPS)
+  Batch size 256... 0.5787 +/- 0.0077 ms (176.14 TFLOPS)
+  Batch size 512... 0.7533 +/- 0.1863 ms (270.58 TFLOPS)
+  Batch size 1024... 1.1710 +/- 0.0187 ms (348.16 TFLOPS)
+  Batch size 2048... 2.0996 +/- 0.0283 ms (388.35 TFLOPS)
+  Batch size 4096... 3.8557 +/- 0.0310 ms (422.95 TFLOPS)
+
+Config: deepseek-v3-scaled-256e8t (E=256, topk=8, H=2560, I=8960)
+  Batch size 1... [2026-01-19 10:37:48] WARNING fused_moe_triton_config.py:128: Using default MoE kernel config. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/sglang_venv/lib/python3.12/site-packages/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_5_1/E=256,N=8960,device_name=NVIDIA_B200.json, you can create them with https://github.com/sgl-project/sglang/tree/main/benchmark/kernels/fused_moe_triton
+[2026-01-19 10:37:48] WARNING fused_moe_triton_config.py:120: Using MoE kernel config with down_moe=False. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/sglang_venv/lib/python3.12/site-packages/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_5_1/E=256,N=8960,device_name=NVIDIA_B200_down.json, you can create them with https://github.com/sgl-project/sglang/tree/main/benchmark/kernels/fused_moe_triton
+0.3702 +/- 0.0486 ms (2.97 TFLOPS)
+  Batch size 2... 0.5140 +/- 0.0076 ms (4.28 TFLOPS)
+  Batch size 4... 0.9162 +/- 0.0096 ms (4.81 TFLOPS)
+  Batch size 8... 1.4623 +/- 0.0102 ms (6.02 TFLOPS)
+  Batch size 16... 2.4737 +/- 0.0275 ms (7.12 TFLOPS)
+  Batch size 32... 4.0148 +/- 0.0696 ms (8.78 TFLOPS)
+  Batch size 64... 5.1983 +/- 0.0670 ms (13.56 TFLOPS)
+  Batch size 128... 5.9246 +/- 0.0612 ms (23.79 TFLOPS)
+  Batch size 256... 6.1450 +/- 0.0503 ms (45.87 TFLOPS)
+  Batch size 512... 6.6829 +/- 0.0209 ms (84.35 TFLOPS)
+  Batch size 1024... 7.1587 +/- 0.0823 ms (157.49 TFLOPS)
+  Batch size 2048... 10.5208 +/- 0.1677 ms (214.32 TFLOPS)
+  Batch size 4096... 19.0831 +/- 0.5291 ms (236.32 TFLOPS)
+
+Config: gpt-oss-small-8e2t (E=8, topk=2, H=2880, I=2880)
+  Batch size 1... [2026-01-19 10:38:05] WARNING fused_moe_triton_config.py:128: Using default MoE kernel config. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/sglang_venv/lib/python3.12/site-packages/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_5_1/E=8,N=2880,device_name=NVIDIA_B200.json, you can create them with https://github.com/sgl-project/sglang/tree/main/benchmark/kernels/fused_moe_triton
+[2026-01-19 10:38:05] WARNING fused_moe_triton_config.py:120: Using MoE kernel config with down_moe=False. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/sglang_venv/lib/python3.12/site-packages/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_5_1/E=8,N=2880,device_name=NVIDIA_B200_down.json, you can create them with https://github.com/sgl-project/sglang/tree/main/benchmark/kernels/fused_moe_triton
+0.1830 +/- 0.0088 ms (0.54 TFLOPS)
+  Batch size 2... 0.1876 +/- 0.0095 ms (1.06 TFLOPS)
+  Batch size 4... 0.1905 +/- 0.0070 ms (2.09 TFLOPS)
+  Batch size 8... 0.1979 +/- 0.0080 ms (4.02 TFLOPS)
+  Batch size 16... 0.2299 +/- 0.0109 ms (6.93 TFLOPS)
+  Batch size 32... 0.2300 +/- 0.0064 ms (13.85 TFLOPS)
+  Batch size 64... 0.2312 +/- 0.0065 ms (27.55 TFLOPS)
+  Batch size 128... 0.2332 +/- 0.0064 ms (54.63 TFLOPS)
+  Batch size 256... 0.2772 +/- 0.0065 ms (91.93 TFLOPS)
+  Batch size 512... 0.3218 +/- 0.0134 ms (158.38 TFLOPS)
+  Batch size 1024... 0.4162 +/- 0.0071 ms (244.89 TFLOPS)
+  Batch size 2048... 0.6233 +/- 0.0099 ms (327.04 TFLOPS)
+  Batch size 4096... 1.0571 +/- 0.0050 ms (385.68 TFLOPS)
+
+Config: gpt-oss-small-16e4t (E=16, topk=4, H=2880, I=2880)
+  Batch size 1... [2026-01-19 10:38:06] WARNING fused_moe_triton_config.py:128: Using default MoE kernel config. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/sglang_venv/lib/python3.12/site-packages/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_5_1/E=16,N=2880,device_name=NVIDIA_B200.json, you can create them with https://github.com/sgl-project/sglang/tree/main/benchmark/kernels/fused_moe_triton
+[2026-01-19 10:38:06] WARNING fused_moe_triton_config.py:120: Using MoE kernel config with down_moe=False. Performance might be sub-optimal! Config file not found at /home/advprop/kernel-twitter/sglang_venv/lib/python3.12/site-packages/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_5_1/E=16,N=2880,device_name=NVIDIA_B200_down.json, you can create them with https://github.com/sgl-project/sglang/tree/main/benchmark/kernels/fused_moe_triton
+0.2632 +/- 0.0166 ms (0.76 TFLOPS)
+  Batch size 2... 0.2651 +/- 0.0157 ms (1.50 TFLOPS)
+  Batch size 4... 0.2681 +/- 0.0159 ms (2.97 TFLOPS)
+  Batch size 8... 0.2879 +/- 0.0086 ms (5.53 TFLOPS)
+  Batch size 16... 0.2992 +/- 0.0083 ms (10.65 TFLOPS)
+  Batch size 32... 0.3216 +/- 0.0086 ms (19.81 TFLOPS)
+  Batch size 64... 0.3030 +/- 0.0061 ms (42.05 TFLOPS)
+  Batch size 128... 0.3081 +/- 0.0062 ms (82.71 TFLOPS)
+  Batch size 256... 0.3928 +/- 0.0057 ms (129.75 TFLOPS)
+  Batch size 512... 0.4440 +/- 0.0078 ms (229.56 TFLOPS)
+  Batch size 1024... 0.6480 +/- 0.0078 ms (314.58 TFLOPS)
+  Batch size 2048... 1.0631 +/- 0.0158 ms (383.50 TFLOPS)
+  Batch size 4096... 1.9927 +/- 0.0284 ms (409.18 TFLOPS)
+
+Results saved to results_sglang_moe_bf16.pkl
