@@ -2,6 +2,10 @@
 
 Benchmarks for comparing FP4 and BF16 MoE kernel performance across inference frameworks on NVIDIA Blackwell B200.
 
+**Article**: [Blackwell NVFP4 Comparison](https://huggingface.co/blog/apsys/blackwell-nvfp4-comparison)
+
+**Author**: [@advpropx](https://x.com/advpropx)
+
 ## Benchmarks
 
 | File | Description |
